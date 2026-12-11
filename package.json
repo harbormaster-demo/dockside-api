@@ -1,0 +1,13 @@
+{
+  "name": "dockside-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Berth booking and arrival notices for the dockside terminal.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "0.21.0",
+    "lodash": "4.17.20"
+  }
+}
